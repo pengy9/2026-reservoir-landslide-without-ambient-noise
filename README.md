@@ -27,7 +27,7 @@ This repository hosts all processed (derived) time series, station metadata, sen
 | `dvv_pair_stats.csv` | Per-pair dv/v statistics (median, std, CC) | 15 |
 | `gnss_daily.csv` | Daily GNSS displacement and rate, 7 stations | ~5056 |
 | `eta_d_daily.csv` | Daily displacement-normalized energy index ηd and components | 23 |
-| `microseismic_daily.csv` | Daily max acceleration and event counts, 3 accelerometers | ~283 |
+| `microseismic_daily.csv` | Daily max acceleration and event counts, 3 accelerometers (1 Oct 2025 – 18 Oct 2026) | 383 |
 | `Vs_sensitivity.csv` | Cover thickness H for Vs = 133–400 m/s | 6 |
 | `reservoir_level.csv` | Three Gorges reservoir daily level and drawdown rate | 501 |
 | `bootstrap_f0.csv` | Moving-block bootstrap of f0 (failure window vs. rest of year) | 6 |

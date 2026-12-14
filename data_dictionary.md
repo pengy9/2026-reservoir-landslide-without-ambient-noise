@@ -76,15 +76,23 @@ Column definitions, units, and conventions for every CSV in [`data/`](data/). Al
 | `disp_mm` | mm | Cumulative surface displacement |
 | `rate_mm_h` | mm/h | Displacement rate (empty on the first day) |
 
-## `microseismic_daily.csv` (283 rows)
+## `microseismic_daily.csv` (383 rows)
+
+Covers 1 October 2025 – 18 October 2026, aligned with the seismometer-derived series (`f0_daily`, `dvv_K_daily`), which end 18 October 2026. The raw accelerometer files extend to 28 October; the last ten days lie outside the shared analysis axis.
 
 | Column | Unit | Definition |
 |---|---|---|
 | `date` | `YYYY-MM-DD` | Day |
-| `acc_max_<ST>_mg` | mg (10⁻³ g) | Daily maximum ground acceleration at accelerometer ST (`G2`, `GP01SX`, `JZ01`) |
-| `acc_n_<ST>` | — | Daily impulsive-event count proxy at ST |
+| `acc_max_<ST>_mg` | mg (10⁻³ g) | Daily maximum ground acceleration at accelerometer ST (`G2`, `GP01SX`, `JZ01`); empty when no reading that day |
+| `acc_n_<ST>` | — | **Count of accelerometer readings exceeding 15 mg that day.** A threshold-crossing proxy, not an STA/LTA event detection: no magnitude threshold, and no removal of rainfall or reservoir-operation transients. It is **sampling-rate dependent** and therefore not directly comparable between intervals with different acquisition settings. |
 
 `JZ01` is the reference station on stable ground.
+
+**Acquisition caveats for `acc_n_*`:**
+
+- Normal sampling is one reading every 7200 s (~12–14/day). From **13 June to 2 July 2026** the G2 sampling interval dropped to ~11 s (median), i.e. the instrument entered a high-frequency/triggered mode; the elevated `acc_n_G2` in that interval largely reflects readout density, not stronger rupture. The six nodal seismometers have **no waveform data for the same 20 days** (a genuine data gap).
+- **20 August – 14 October 2026**: G2 has no readings (56 days); `acc_max_G2_mg` is empty and `acc_n_G2` is 0 for those rows. `GP01SX` and `JZ01` have near-complete coverage over the same interval.
+- The 15 mg threshold and acquisition settings are unchanged across the file; no renormalization has been applied.
 
 ## `reservoir_level.csv` (501 rows)
 
