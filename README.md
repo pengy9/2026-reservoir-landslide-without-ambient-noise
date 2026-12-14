@@ -10,9 +10,12 @@ This repository hosts all processed (derived) time series, station metadata, sen
 
 ## What is here
 
-- **[`supplemental_material.md`](supplemental_material.md)** — full Supplemental Material (station metadata, processing parameters, sensitivity tests, all tables S1–S8).
+- **[`supplemental_material.pdf`](supplemental_material.pdf)** — typeset PDF version of the Supplemental Material (submission-ready).
+- **[`supplemental_material.md`](supplemental_material.md)** — full Supplemental Material in Markdown (station metadata, processing parameters, sensitivity tests, all tables S1–S8).
+- **[`data_dictionary.md`](data_dictionary.md)** — column definitions, units, and date conventions for every CSV.
 - **[`data/`](data/)** — all derived data as CSV files.
-- **[`figures/`](figures/) — `figS1_reservoir.png`** — reservoir-level drawdown vs. stiffness metrics.
+- **[`figures/figS1_reservoir.png`](figures/figS1_reservoir.png)** — reservoir-level drawdown vs. stiffness metrics (Figure S1).
+- **[`figures/figS2_K.png`](figures/figS2_K.png)** — full-year coda decorrelation K (Figure S2).
 
 ## Data files (`data/`)
 

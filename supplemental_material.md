@@ -2,10 +2,12 @@
 
 **Stiffness-silent sliding: Translational reservoir-landslide slip without ambient-noise precursors**
 
-This repository is the Supplemental Material accompanying the manuscript. It contains all derived time series (as CSV files in [`data/`](data/)), one figure, and the full description of station metadata, processing parameters, and sensitivity tests. Raw waveforms are **not** included.
+This repository is the Supplemental Material accompanying the manuscript. It contains all derived time series (as CSV files in [`data/`](data/)), two supplemental figures, and the full description of station metadata, processing parameters, and sensitivity tests. A typeset PDF version is provided as [`supplemental_material.pdf`](supplemental_material.pdf). Raw waveforms are **not** included.
 
-- Data files: [`data/`](data/)
-- Figure: [`figures/figS1_reservoir.png`](figures/figS1_reservoir.png)
+- Data files: [`data/`](data/) — see [`data_dictionary.md`](data_dictionary.md) for column definitions and units
+- Figure S1: [`figures/figS1_reservoir.png`](figures/figS1_reservoir.png)
+- Figure S2: [`figures/figS2_K.png`](figures/figS2_K.png)
+- Typeset PDF: [`supplemental_material.pdf`](supplemental_material.pdf)
 
 ---
 
@@ -183,6 +185,12 @@ The 5 Hz geophones roll off below ~5 Hz, but (a) the HVSR is a ratio of horizont
 ### S4.10. Environmental (hydrologic) variables vs. noise metrics
 
 No rainfall or air-temperature records were available for the site. As hydrologic proxies we therefore provide (i) the Three Gorges reservoir daily level and drawdown rate and (ii) volumetric soil-moisture content from four sensors installed on the slide from 14 June 2026. [`data/environmental_noise.csv`](data/environmental_noise.csv) aligns these variables with the daily medians of K, dv/v, and f0, so the absence of a hydrologic signature in the stiffness metrics can be checked directly.
+
+### S4.11. Coda decorrelation K and its February–April transient
+
+The full-year coda decorrelation K (= 1 − CC) series, moved here from the main-text Figure 4 to keep that figure focused on the failure window, is shown in Figure S2. K declined by 0.13 from February to late April 2026 and recovered by late May. This transient is not a failure precursor because it is synchronous across 14 of 15 station pairs and independent of inter-station distance (a regional scattering change), is unaccompanied by any dv/v change, and recovers before the onset of acceleration. Full daily K values are in [`data/dvv_K_daily.csv`](data/dvv_K_daily.csv).
+
+**Figure S2.** Coda decorrelation K (median ± IQR across station pairs) across the year, with the failure window shaded. The transient February–April decline is synchronous across 14 of 15 pairs, unaccompanied by dv/v change, and recovered by late May, indicating a regional scattering change rather than a local failure precursor. See [`figures/figS2_K.png`](figures/figS2_K.png).
 
 ---
 
